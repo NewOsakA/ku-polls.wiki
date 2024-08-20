@@ -4,7 +4,7 @@
 # KU Polls Vision and Scope
 
 Author:  Achirawich Phongpanich   
-Revised: 20-8-2024
+Revised: 20 Aug 2024
 
 ## Background
 
