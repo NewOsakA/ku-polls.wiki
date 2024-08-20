@@ -1,7 +1,7 @@
 # [ku-polls](https://github.com/NewOsakA/ku-polls)
 
-* [Vision and Scope](https://github.com/NewOsakA/ku-polls/wiki/Vision-and-Scope)
+* [[Vision and Scope]]
 
-* [Requirements](../../wiki/Requirements)
+* [[Requirements]]
 
-* [Project Plan](../../wiki/Project%20Plan)
+* [[Project Plan]]
