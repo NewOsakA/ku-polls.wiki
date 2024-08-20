@@ -1,6 +1,3 @@
-> This is an example Project Plan for KU Polls. 
-> You may use it, but you should carefully read and customize it.
-
 # KU Polls Project Plan 
 
 Author:  Achirawich Phongpanich    
@@ -56,7 +53,7 @@ Each iteration starts on Monday and ends on Sunday.
 - Github Wiki for project documents.
 - Github Project for backlog, task planning, and iteration task boards.
 - PyCharm IDE for coding and running tests.
-- Line and Discord for communicating.
+- Line and Discord for communicating with team members.
 
 
 ## Timeline
