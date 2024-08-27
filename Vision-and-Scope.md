@@ -1,6 +1,3 @@
-> This is an example Vision & Scope for KU Polls. 
-> You may use it, but you should carefully read and customize it.
-
 # KU Polls Vision and Scope
 
 Author:  Achirawich Phongpanich   
