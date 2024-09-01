@@ -7,3 +7,10 @@
 5. Admins can add, edit, or delete poll questions using the admin interface.
 6. The system should display a message if a user tries to access a poll detail page when the poll is not available.
 7. Users visiting the base URL of the website should be redirected to the polls index page.
+8. Users will be redirected to polls index with an error message if voting is not allowed.
+9. Users will receive an error message if they attempt to vote on a closed poll.
+
+## Non-Functional Requirements
+
+1. Admin can separate sensitive configuration data from the source code.
+2. Configuration data externalized using python-decouple.
