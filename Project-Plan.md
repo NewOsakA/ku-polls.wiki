@@ -68,8 +68,6 @@ Each iteration starts on Monday and ends on Sunday.
 |     2     | Apply page styling using CSS. |
 |           | Separate sensitive configuration data from source code.|
 |           | Each poll may have an end date that is the final date for submitting a choice. |
-|           | Improved Navigation. Can navigate between pages without voting and without using the browser "back" button. |
-|           | Unit tests and code coverage are run automatically when new code is pushed to Github. |
 |     3     | Add authentication in order to vote. A visitor must authenticate ("log in") to submit a choice. |
 |           | An authenticated user can view and change his/her previous "vote". |
 |           | Unauthenticated visitors can view polls and results, but cannot vote. |
