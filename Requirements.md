@@ -9,6 +9,10 @@
 7. Users visiting the base URL of the website should be redirected to the polls index page.
 8. Users will be redirected to polls index with an error message if voting is not allowed.
 9. Users will receive an error message if they attempt to vote on a closed poll.
+10. Users Authentication is required to submit or change a vote.
+11. Users can change their vote during the polling period, with the previously selected choice displayed.
+12. Login and logout links are consistently displayed on all pages.
+13. Users receive a message after successfully submitting or changing the vote.
 
 ## Non-Functional Requirements
 
