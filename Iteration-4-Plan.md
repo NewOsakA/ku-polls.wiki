@@ -1,5 +1,5 @@
 ## Goal
-The objective of this iteration is to produce a high-quality app that others can install and run effortlessly.
+The objective of this iteration is to produce a good quality app that others can install and run.
 
 ## Milestone
 1. Display all published polls, sorted by date.
